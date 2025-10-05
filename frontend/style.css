@@ -1,0 +1,69 @@
+#stats-container {
+    display: flex;                  /* put boxes in a row */
+    justify-content: space-around;  /* space them evenly */
+    margin: 20px 0;
+}
+
+.stat-box {
+    flex: 1;                        /* equal width */
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #c20f0f;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.stat-box h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: white;
+}
+
+.stat-box p {
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(236, 221, 221);
+}
+
+.video-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* scroll horizontally if needed */
+    margin-top: 20px;
+}
+
+.video-card {
+    flex: 0 0 200px; /* fixed width */
+    background: #f8f9fa;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+.video-card img {
+    width: 100%;
+    height: auto;
+}
+
+.video-card h4 {
+    font-size: 14px;
+    margin: 10px 5px 5px 5px;
+}
+
+.video-card p {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/*This is for the dark mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+body.dark-mode .video-card {
+  background: #1e1e1e;
+}
