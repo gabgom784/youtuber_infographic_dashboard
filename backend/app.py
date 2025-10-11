@@ -14,6 +14,8 @@ from dotenv import load_dotenv
 app = Flask(__name__)
 CORS(app)  #This part is needed to connect to the frontend apparently.
 
+print("I love pie")
+
 YOUTUBE_API_KEY = os.getenv("YOUTUBE_API_KEY")
 
 @app.route("/")
