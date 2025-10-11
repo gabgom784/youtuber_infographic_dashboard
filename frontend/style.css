@@ -67,3 +67,10 @@ body.dark-mode {
 body.dark-mode .video-card {
   background: #1e1e1e;
 }
+
+/* Media Queries */
+@media screen and (max-width: 800px) {
+    #stats-container {
+        flex-direction: column;
+    }
+}

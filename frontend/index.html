@@ -12,21 +12,16 @@
         <h1>Welcome to Youtuber Infographic</h1>
     </header>
     <main>
-        <div>
-            <section id="search-section">
-                <input type="text" id="youtuberInput" placeholder="Enter YouTuber name">
-                <button id="youtuberSearchButton">Search</button>
-                <button id="saveYoutuberBtn">Save Youtuber</button>
-                <button id="darkModeToggle">🌙 Dark Mode</button>
-                <button id="exportButton">Export as Excel Sheet</button>
-            </section>
-            
-
-        </div>
-
-        <h2 id="youtubeAnnouncment"></h2>
+        <section id="search-section">
+            <input type="text" id="youtuberInput" placeholder="Enter YouTuber name">
+            <button id="youtuberSearchButton">Search</button>
+            <button id="saveYoutuberBtn">Save Youtuber</button>
+            <button id="darkModeToggle">🌙 Dark Mode</button>
+            <button id="exportButton">Export as Excel Sheet</button>
+        </section>
 
         <section id="channel-info">
+            <h2 id="youtubeAnnouncment"></h2>
             <div>
                 <img id="channel-thumbnail" alt="Channel Thumbnail">
                 <div id="channel-location">
@@ -38,7 +33,7 @@
                 <h2 id="channel-title"></h2>
                 <p id="channel-description"></p>
             </div>
-         </section>
+        </section>
 
         <section id="stats-container">
             <div class="stat-box">
@@ -55,39 +50,36 @@
             </div>
         </section>
 
-    <div id="saved-youtubers">
-        <h3>⭐ Saved Youtubers</h3>
-        <ul id="savedList"></ul>
-    </div>
+        <div id="saved-youtubers">
+            <h3>⭐ Saved Youtubers</h3>
+            <ul id="savedList"></ul>
+        </div>
 
         <p>Content goes here...</p>
 
-    <h2> Latest Videos</h2>
-    <section id="latest-videos-container" class="video-container"></section>
-    <h2>Top Performing Video</h2>
-    <section id="top-video-container"></section>
-    
-    <label for="metricSelect">Select a Metric</label>
-    <select id="metric-select">
-        <option value="views">Views</option>
-        <option value="likes">Likes</option>
-        <option value="comments">Comments</option>
-    </select>
+        <h2> Latest Videos</h2>
+        <section id="latest-videos-container" class="video-container"></section>
+        <h2>Top Performing Video</h2>
+        <section id="top-video-container"></section>
+        
+        <label for="metricSelect">Select a Metric</label>
+        <select id="metric-select">
+            <option value="views">Views</option>
+            <option value="likes">Likes</option>
+            <option value="comments">Comments</option>
+        </select>
 
-    <section id="video-chart">
-        <h3>Latest 8 Videos - </h3>
-        <canvas id="viewsChart"></canvas>
-    </section>
-
+        <section id="video-chart">
+            <h3>Latest 8 Videos - </h3>
+            <canvas id="viewsChart"></canvas>
+        </section>
     </main>
     
-
-
     <footer>
         <p>&copy; 2023 Youtuber Infographic</p>
     </footer>
+
     <script src="script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
 </body>
 </html>
