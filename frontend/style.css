@@ -1,3 +1,7 @@
+:root {
+    --red: #c20f0f;
+}
+
 #stats-container {
     display: flex;                  /* put boxes in a row */
     justify-content: space-around;  /* space them evenly */
@@ -9,7 +13,7 @@
     margin: 10px;
     padding: 20px;
     border-radius: 10px;
-    background-color: #c20f0f;
+    background-color: var(--red);
     text-align: center;
     box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
