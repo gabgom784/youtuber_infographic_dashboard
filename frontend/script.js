@@ -200,8 +200,9 @@ function renderChart(videoData, metric="views") {
         }
     });
 }
-
-//This is for saving the youtubers
+/////////////////////////////////////////
+/////This is for saving the youtubers////
+/////////////////////////////////////////
 document.getElementById("saveYoutuberBtn").addEventListener("click", () => {
     let youtuberName = document.getElementById("youtuberInput").value;
     if(!youtuberName){
@@ -228,10 +229,10 @@ function renderSavedYoutubers(saved) {
         viewBtn.innerText = "View";
         viewBtn.onclick = () => loadYoutuber(name);
 
-        let removeBtn = document.createElement("button");
+        let removeBtn = document.createElement("button"); //Here is the functionality in order to delete the youtuber from there.
         removeBtn.innerText = "Remove";
         removeBtn.onclick = async () => {
-            await fetch(`/api/saved_youtubers/${name}`, { method: "DELETE" });
+            await fetch(`/api/delete_saved_youtubers/${name}`, { method: "DELETE" });
             fetchSavedYoutubers();
         };
 
@@ -254,6 +255,8 @@ function loadYoutuber(youtuberName){
     document.getElementById("youtuberInput").value = youtuberName;
     getInformation(youtuberName);
 }
+
+
 
 // Load on startup
 window.onload = () => {

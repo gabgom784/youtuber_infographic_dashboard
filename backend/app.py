@@ -288,6 +288,21 @@ def save_youtuber():
     conn.close()
     return jsonify({"status": "saved youtuber", "name": name})
 
+
+@app.route("/api/delete_saved_youtubers/<name>", methods=["DELETE"])
+def delete_youtuber(name):
+    conn = get_db_connection()
+    
+    cursor = conn.execute("SELECT * FROM saved_youtubers WHERE name = ?", (name,))
+    already_existing = cursor.fetchone()
+    if(already_existing):
+        conn.execute("DELETE FROM saved_youtubers WHERE (name) = ?", (name, ))
+    conn.commit()
+    conn.close()
+    return jsonify({"status": "deleted youtuber", "name": name})
+
+
+
 if __name__ == "__main__":
     init_db()
     print(app.url_map)
